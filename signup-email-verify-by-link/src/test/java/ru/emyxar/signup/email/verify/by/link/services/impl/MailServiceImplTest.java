@@ -1,4 +1,4 @@
-package ru.emyxar.signup.email.verify.services.impl;
+package ru.emyxar.signup.email.verify.by.link.services.impl;
 
 import jakarta.mail.Session;
 import jakarta.mail.internet.InternetAddress;
@@ -16,7 +16,7 @@ import org.springframework.data.redis.core.ValueOperations;
 import org.springframework.mail.MailSendException;
 import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.test.util.ReflectionTestUtils;
-import ru.emyxar.signup.email.verify.dto.RedisMailDto;
+import ru.emyxar.signup.email.verify.by.link.dto.RedisMailDto;
 
 import java.time.Duration;
 import java.util.Properties;

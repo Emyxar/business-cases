@@ -1,4 +1,4 @@
-package ru.emyxar.signup.email.verify;
+package ru.emyxar.signup.email.verify.by.link;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

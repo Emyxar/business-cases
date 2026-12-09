@@ -1,4 +1,4 @@
-package ru.emyxar.signup.email.verify.controller;
+package ru.emyxar.signup.email.verify.by.link.controller;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -7,8 +7,8 @@ import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
 import org.springframework.http.MediaType;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.servlet.MockMvc;
-import ru.emyxar.signup.email.verify.model.RegisterV1Response;
-import ru.emyxar.signup.email.verify.services.AuthService;
+import ru.emyxar.signup.email.verify.by.link.model.RegisterV1Response;
+import ru.emyxar.signup.email.verify.by.link.services.AuthService;
 
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.mockito.ArgumentMatchers.any;

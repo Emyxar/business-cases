@@ -1,4 +1,4 @@
-package ru.emyxar.signup.email.verify.services.impl;
+package ru.emyxar.signup.email.verify.by.link.services.impl;
 
 import jakarta.mail.MessagingException;
 import jakarta.mail.internet.MimeMessage;
@@ -11,8 +11,8 @@ import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.mail.javamail.MimeMessageHelper;
 import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Service;
-import ru.emyxar.signup.email.verify.dto.RedisMailDto;
-import ru.emyxar.signup.email.verify.services.MailService;
+import ru.emyxar.signup.email.verify.by.link.dto.RedisMailDto;
+import ru.emyxar.signup.email.verify.by.link.services.MailService;
 
 import java.time.Duration;
 

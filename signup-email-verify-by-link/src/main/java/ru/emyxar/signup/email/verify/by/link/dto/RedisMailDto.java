@@ -1,3 +1,3 @@
-package ru.emyxar.signup.email.verify.dto;
+package ru.emyxar.signup.email.verify.by.link.dto;
 
 public record RedisMailDto(String key, String value, Long ttl) { }

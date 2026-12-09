@@ -1,4 +1,4 @@
-package ru.emyxar.signup.email.verify.utils;
+package ru.emyxar.signup.email.verify.by.link.utils;
 
 import io.jsonwebtoken.Claims;
 import org.junit.jupiter.api.BeforeEach;

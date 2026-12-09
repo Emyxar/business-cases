@@ -1,4 +1,4 @@
-package ru.emyxar.signup.email.verify;
+package ru.emyxar.signup.email.verify.by.link;
 
 import com.jayway.jsonpath.JsonPath;
 import jakarta.mail.Session;
@@ -19,8 +19,8 @@ import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
-import ru.emyxar.signup.email.verify.repositories.UserRepository;
-import ru.emyxar.signup.email.verify.utils.JwtUtils;
+import ru.emyxar.signup.email.verify.by.link.repositories.UserRepository;
+import ru.emyxar.signup.email.verify.by.link.utils.JwtUtils;
 
 import java.time.Duration;
 import java.util.List;

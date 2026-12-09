@@ -1,16 +1,16 @@
-package ru.emyxar.signup.email.verify.controller;
+package ru.emyxar.signup.email.verify.by.link.controller;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;
-import ru.emyxar.signup.email.verify.api.DefaultApi;
-import ru.emyxar.signup.email.verify.model.ApiRegisterConfirmV1Response;
-import ru.emyxar.signup.email.verify.model.ApiRegisterResendV1Response;
-import ru.emyxar.signup.email.verify.model.ApiRegisterV1Response;
-import ru.emyxar.signup.email.verify.model.RegisterConfirmV1Request;
-import ru.emyxar.signup.email.verify.model.RegisterResendV1Request;
-import ru.emyxar.signup.email.verify.model.RegisterV1Request;
-import ru.emyxar.signup.email.verify.services.AuthService;
+import ru.emyxar.signup.email.verify.by.link.api.DefaultApi;
+import ru.emyxar.signup.email.verify.by.link.model.ApiRegisterConfirmV1Response;
+import ru.emyxar.signup.email.verify.by.link.model.ApiRegisterResendV1Response;
+import ru.emyxar.signup.email.verify.by.link.model.ApiRegisterV1Response;
+import ru.emyxar.signup.email.verify.by.link.model.RegisterConfirmV1Request;
+import ru.emyxar.signup.email.verify.by.link.model.RegisterResendV1Request;
+import ru.emyxar.signup.email.verify.by.link.model.RegisterV1Request;
+import ru.emyxar.signup.email.verify.by.link.services.AuthService;
 
 import java.time.OffsetDateTime;
 

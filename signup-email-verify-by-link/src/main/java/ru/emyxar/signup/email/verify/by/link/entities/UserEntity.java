@@ -1,4 +1,4 @@
-package ru.emyxar.signup.email.verify.entities;
+package ru.emyxar.signup.email.verify.by.link.entities;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

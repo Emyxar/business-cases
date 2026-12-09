@@ -11,7 +11,7 @@
 	<groupId>ru.emyxar</groupId>
 	<artifactId>signup-email-verify-by-link</artifactId>
 	<version>1.0.0</version>
-	<name>signup-email-verify</name>
+	<name>signup-email-verify-by-link</name>
 	<description>Бизнес кейс регистрации и подтверждения почты пользователя</description>
 
 	<properties>
@@ -171,8 +171,8 @@
 						<configuration>
 							<inputSpec>${project.basedir}/src/main/resources/openapi.yaml</inputSpec>
 							<generatorName>spring</generatorName>
-							<apiPackage>ru.emyxar.signup.email.verify.api</apiPackage>
-							<modelPackage>ru.emyxar.signup.email.verify.model</modelPackage>
+							<apiPackage>ru.emyxar.signup.email.verify.by.link.api</apiPackage>
+							<modelPackage>ru.emyxar.signup.email.verify.by.link.model</modelPackage>
 							<supportingFilesToGenerate>ApiUtil.java</supportingFilesToGenerate>
 							<configOptions>
 								<useTags>true</useTags>

@@ -1,4 +1,4 @@
-package ru.emyxar.signup.email.verify.services.impl;
+package ru.emyxar.signup.email.verify.by.link.services.impl;
 
 import io.jsonwebtoken.Claims;
 import org.junit.jupiter.api.BeforeEach;
@@ -16,15 +16,15 @@ import org.springframework.data.redis.core.ValueOperations;
 import org.springframework.test.util.ReflectionTestUtils;
 import org.thymeleaf.TemplateEngine;
 import org.thymeleaf.context.Context;
-import ru.emyxar.signup.email.verify.dto.RedisMailDto;
-import ru.emyxar.signup.email.verify.entities.UserEntity;
-import ru.emyxar.signup.email.verify.model.RegisterConfirmV1Request;
-import ru.emyxar.signup.email.verify.model.RegisterResendV1Request;
-import ru.emyxar.signup.email.verify.model.RegisterV1Request;
-import ru.emyxar.signup.email.verify.model.RegisterV1Response;
-import ru.emyxar.signup.email.verify.repositories.UserRepository;
-import ru.emyxar.signup.email.verify.services.MailService;
-import ru.emyxar.signup.email.verify.utils.JwtUtils;
+import ru.emyxar.signup.email.verify.by.link.dto.RedisMailDto;
+import ru.emyxar.signup.email.verify.by.link.entities.UserEntity;
+import ru.emyxar.signup.email.verify.by.link.model.RegisterConfirmV1Request;
+import ru.emyxar.signup.email.verify.by.link.model.RegisterResendV1Request;
+import ru.emyxar.signup.email.verify.by.link.model.RegisterV1Request;
+import ru.emyxar.signup.email.verify.by.link.model.RegisterV1Response;
+import ru.emyxar.signup.email.verify.by.link.repositories.UserRepository;
+import ru.emyxar.signup.email.verify.by.link.services.MailService;
+import ru.emyxar.signup.email.verify.by.link.utils.JwtUtils;
 
 import java.time.Duration;
 import java.util.Optional;

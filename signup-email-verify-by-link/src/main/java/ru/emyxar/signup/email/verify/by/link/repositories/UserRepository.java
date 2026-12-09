@@ -1,8 +1,8 @@
-package ru.emyxar.signup.email.verify.repositories;
+package ru.emyxar.signup.email.verify.by.link.repositories;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
-import ru.emyxar.signup.email.verify.entities.UserEntity;
+import ru.emyxar.signup.email.verify.by.link.entities.UserEntity;
 
 import java.util.Optional;
 import java.util.UUID;
